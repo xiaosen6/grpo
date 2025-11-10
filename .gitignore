@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Logs and checkpoints
+logs/
+*.log
+*.ckpt
+*.pt
+*.bin
+*.safetensors
+
+# Outputs and local artifacts
+outputs/
+final_merged_model/
+grpo_checkpoint/
+
+# Large local indexes/data (keep scripts under grpo/datasets/)
+indexes/
+data/
+cache/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
